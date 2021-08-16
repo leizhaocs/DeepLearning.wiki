@@ -5,7 +5,7 @@
 * [Build]()
 * [Run]()
 * [Config File](https://github.com/leizhaocs/DeepLearning/wiki/Config-File)
-* [Folder Structure]()
+* [Folder Structure](https://github.com/leizhaocs/DeepLearning/wiki/Folder-Structure)
 * [Layers]()
 * * [Input Layer]()
 * * [Convolution Layer]()
