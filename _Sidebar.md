@@ -1,1 +1,1 @@
-[Home]
+[Home](https://github.com/leizhaocs/DeepLearning/wiki)
