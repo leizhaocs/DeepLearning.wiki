@@ -6,7 +6,7 @@ Currently, DeepLearning supports the following features:
 * Currently, support the following layers
 * * Convolutional layer
 * * Fully connected layer
-* * Pooling layer (max pooling and mean pooling)
+* * Pooling layer (max pooling)
 * * Activation layer (ReLU, Sigmoid, Tanh and Softmax)
 * * Dropout layer
 * * Batch Normalization layer
