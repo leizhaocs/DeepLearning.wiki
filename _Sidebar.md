@@ -20,5 +20,6 @@
 * * [Cross Entropy]()
 * * [Mean Squared Error]()
 * [Weight Initialization]()
+* [Learning Algorithms]()
 
 **Deep Reinforcement Learning**
