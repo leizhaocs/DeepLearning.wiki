@@ -14,5 +14,8 @@
 * * [Activation Layer]()
 * * [Dropout Layer]()
 * * [Batch Normalization Layer]()
+* [Loss Functions]()
+* * [Cross Entropy]()
+* * [Mean Squared Error]()
 
 **Deep Reinforcement Learning**
