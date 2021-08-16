@@ -1,1 +1,0 @@
-There are some tested CNN structures provided in the cfg folder. These structures have been validated against the original papers. Currently, DeepLearning provides the following structures:
