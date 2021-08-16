@@ -1,7 +1,7 @@
 [Home](https://github.com/leizhaocs/DeepLearning/wiki)
 
 **DeepLearning Framework**
-* [Features]()
+* [Features](https://github.com/leizhaocs/DeepLearning/wiki/Features)
 * [Build]()
 * [Run]()
 * [Config File](https://github.com/leizhaocs/DeepLearning/wiki/Config-File)
