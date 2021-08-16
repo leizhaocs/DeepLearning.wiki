@@ -6,7 +6,13 @@
 * Run
 * Config File
 * Folder Structure
-
-**Deep Learning**
+* Layers
+* * Input Layer
+* * Convolution Layer
+* * Fully Connected Layer
+* * Pooling Layer
+* * Activation Layer
+* * Dropout Layer
+* * Batch Normalization Layer
 
 **Deep Reinforcement Learning**
