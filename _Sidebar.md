@@ -17,5 +17,6 @@
 * [Loss Functions]()
 * * [Cross Entropy]()
 * * [Mean Squared Error]()
+* [Weight Initialization]()
 
 **Deep Reinforcement Learning**
