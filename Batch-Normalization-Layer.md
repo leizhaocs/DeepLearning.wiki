@@ -6,6 +6,8 @@ The following figure from the [original paper](https://arxiv.org/pdf/1502.03167.
 
 ![Screenshot from 2021-08-18 23-45-19](https://user-images.githubusercontent.com/7908886/130005825-ecfb68fd-587e-407a-8b7c-0bd265caa937.png)
 
+For training, we first compute the mean ($$\LaTeX$$) and variance of each batch, as shown by the first two equations in the above figure. The mean and 
+
 ## Backward propagation
 
 The real tricky part is how to calculate the backward propagation. There are two ways to demonstrate this. The first one is to use the computation graph. [This post](https://kratzert.github.io/2016/02/12/understanding-the-gradient-flow-through-the-batch-normalization-layer.html) is a good resource that uses this method. The second way is to use hand calculation to explain how to calculate the backward propagation. [This post](https://kevinzakka.github.io/2016/09/14/batch_normalization/) is a good resource that uses this method.
