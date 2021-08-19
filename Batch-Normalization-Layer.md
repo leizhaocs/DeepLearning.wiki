@@ -6,7 +6,7 @@ The following figure from the [original paper](https://arxiv.org/pdf/1502.03167.
 
 ![Screenshot from 2021-08-18 23-45-19](https://user-images.githubusercontent.com/7908886/130005825-ecfb68fd-587e-407a-8b7c-0bd265caa937.png)
 
-For training, we first compute the mean (<img src="https://render.githubusercontent.com/render/math?math=\mu_B">) and variance (<img src="https://render.githubusercontent.com/render/math?math=\sigma_B^2">) of each batch, as shown by the first two equations in the above figure. The mean and variance are calculated along the batch, width and height dimensions, only the channel dimension will be preserved. That is, if the input (<img src="https://render.githubusercontent.com/render/math?math=x">) is a four-dimensional tensor (<N,C,H,W>), the mean and variance are both a vector containing C elements.
+For training, we first compute the mean (<img src="https://render.githubusercontent.com/render/math?math=\mu_B">) and variance (<img src="https://render.githubusercontent.com/render/math?math=\sigma_B^2">) of each batch, as shown in the first two equations in the above figure. The mean and variance are calculated along the batch, width and height dimensions, only the channel dimension will be preserved. That is, if the input (<img src="https://render.githubusercontent.com/render/math?math=x">) is a four-dimensional tensor (<N,C,H,W>), the mean and variance are both a vector containing C elements. Then we normalize the input by using this mean and variance to get (<img src="https://render.githubusercontent.com/render/math?math=\hat{x}">) as shown in the third equation in the above figure.
 
 ## Backward propagation
 
