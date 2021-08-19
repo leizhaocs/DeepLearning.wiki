@@ -12,7 +12,7 @@ Then we update the running mean and variance using this batch mean and batch var
 
 <img src="https://render.githubusercontent.com/render/math?math=\mu_R = 0.99*\mu_R+0.01*\mu_B">
 
-<img src="https://render.githubusercontent.com/render/math?math=\sigma_R^2 = 0.99*\sigma_F^2+0.01*\sigma_B^2">
+<img src="https://render.githubusercontent.com/render/math?math=\sigma_R^2 = 0.99*\sigma_R^2+0.01*\sigma_B^2">
 
 ## Backward propagation
 
