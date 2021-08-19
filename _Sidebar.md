@@ -15,7 +15,7 @@
 * * [Pooling Layer]()
 * * [Activation Layer]()
 * * [Dropout Layer]()
-* * [Batch Normalization Layer]()
+* * [Batch Normalization Layer](https://github.com/leizhaocs/DeepLearning/wiki/Batch-Normalization-Layer)
 * [Loss Functions]()
 * * [Cross Entropy]()
 * * [Mean Squared Error]()
