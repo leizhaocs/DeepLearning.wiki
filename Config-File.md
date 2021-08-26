@@ -1,1 +1,0 @@
-Config files are composed of sections.
